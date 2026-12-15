@@ -15265,7 +15265,7 @@
 				)
 			)
 		)
-		(property "Internal Part Number" "3-0000321"
+		(property "Internal Part Number" "3-0000324"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23209,7 +23209,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "3-0000321"
+	(gr_text "3-0000324"
 		(at 106.68 61.468 0)
 		(layer "B.SilkS")
 		(uuid "c273ba64-efd5-4935-8747-a4b68c994ccc")
