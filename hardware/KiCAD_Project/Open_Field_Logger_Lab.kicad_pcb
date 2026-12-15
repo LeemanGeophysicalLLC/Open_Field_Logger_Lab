@@ -9,8 +9,8 @@
 	(paper "USLetter")
 	(title_block
 		(title "Open Field Logger Lab")
-		(date "2026-10-26")
-		(rev "1.2")
+		(date "2026-12-15")
+		(rev "1.3")
 		(company "Leeman Geophysical LLC")
 		(comment 1 "(479) 373-3736")
 		(comment 2 "Gentry, AR 72734")
@@ -22910,7 +22910,7 @@
 			(justify right)
 		)
 	)
-	(gr_text "Leeman Geophysical LLC\nOpen Field Logger Lab\nRev 1.2"
+	(gr_text "Leeman Geophysical LLC\nOpen Field Logger Lab\nRev 1.3"
 		(at 111.633 67.183 0)
 		(layer "F.SilkS")
 		(uuid "f8d3f293-5c43-4f63-b859-24d30db30d02")

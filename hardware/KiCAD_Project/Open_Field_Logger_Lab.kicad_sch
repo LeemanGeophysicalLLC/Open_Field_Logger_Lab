@@ -6,8 +6,8 @@
 	(paper "USLetter")
 	(title_block
 		(title "Open Field Logger Lab PCB")
-		(date "2026-10-26")
-		(rev "1.2")
+		(date "2026-12-15")
+		(rev "1.3")
 		(company "Leeman Geophysical LLC")
 		(comment 1 "(479) 373-3736")
 		(comment 2 "Gentry AR, 72734")
